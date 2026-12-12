@@ -1,0 +1,28 @@
+:root {
+  font-family: Inter, "SF Pro Display", "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: #17231d;
+  background: #f4f5f0;
+  --ink: #17231d;
+  --muted: #667268;
+  --line: #dde2da;
+  --green: #205c3e;
+  --green-dark: #164631;
+  --green-soft: #e7eee7;
+  --cream: #f4f5f0;
+  --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
