@@ -1,4 +1,4 @@
-# to-do-app# Daylist — Full-Stack Task Management Application
+# to-do-app/Daylist — Full-Stack Task Management Application
 
 A modern, responsive task management application designed to help
 users organize daily tasks, track progress, and manage productivity
